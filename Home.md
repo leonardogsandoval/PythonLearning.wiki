@@ -46,7 +46,11 @@ this module can be used to find the absolute path where a Python file is running
 
 `from pathlib import Path`   import the Path class
 
-script_dir = Path(__file__)  get the full absolute path of the script running
+`script_dir = Path(__file__) ` get the full absolute path of the script running
+
+`print(script_dir.parent)` Will print only the  parent directory where the script is located
+
+`script_dir = Path(__file__).parent ` another way is to store the directory in the variable
 
 ## SMTP LIB 
 
