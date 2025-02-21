@@ -21,6 +21,12 @@ additionally, we can read the lines of the file with readlines method, this will
 and we need to close the file to avoid useless consumption of resources
 `file.close()`
 
+
+### Open a file to write on it
+
+`file = open ('file.txt', 'w')`  
+`file.write(text)`
+`file.close()`
 ## SMTP LIB 
 
 This library is used to connect to a mail server and send emails from it.
