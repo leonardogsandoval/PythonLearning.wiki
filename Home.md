@@ -36,6 +36,10 @@ and we need to close the file to avoid useless consumption of resources
 `file.seek(0,0)`  # this will restart the cursor to the start of the file
 
 `file.close()`
+
+### Open a file to append on it and read if needed
+`file = open ('file.txt', 'a+')`  
+
 ## SMTP LIB 
 
 This library is used to connect to a mail server and send emails from it.
