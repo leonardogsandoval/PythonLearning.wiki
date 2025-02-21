@@ -14,8 +14,9 @@ we can read a specific number of characters with read(5), for example it will re
 additionally, we can read the lines of the file with readlines method, this will provide a variable of the type list, with all the lines as elements of the list
 
 `lines = file.readlines()`
-`for line in lines:
-  print(line)`
+
+`for line in lines:`
+ ` print(line)``
 
 and we need to close the file to avoid useless consumption of resources
 `file.close()`
