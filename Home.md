@@ -95,3 +95,36 @@ The now metthos has attributes like, year, day, month, hour, minute
 
 we can provide a date to the datetime module
 `date_of_birth = dt.datetime(year=1995, month=12, day=15, hour=4)`
+
+
+## API connections
+
+`import requests`
+
+
+`def get_quote():`
+    `url = "https://api.kanye.rest"`
+    `response = requests.get(url)`
+    `response.raise_for_status()`
+    
+    `data = response.json()`
+    `msg = data["quote"] `
+
+
+some Apis will require parameters
+
+`def is_night():`
+    `parameter = {`
+        `"lat": MY_LAT,`
+        `"lng": MY_LONG,`
+        `"formatted": 0`
+    `}`
+    `sunset_api_url ="https://api.sunrisesunset.io/json"`
+    `sunset_response = requests.get(sunset_api_url, params=parameter)`
+    `sunset_response.raise_for_status()`
+    `sunset_data = sunset_response.json()`
+    `sunrise = int(sunset_data["results"]["sunrise"].split("T")[1].split(":")[0])`
+    `sunset = int(sunset_data["results"]["sunset"].split("T")[1].split(":")[0])`
+    `time_now = datetime.now().hour`
+`     if time_now >= sunset or time_now <= sunrise:`
+        `return True`
