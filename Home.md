@@ -1,4 +1,4 @@
-# PYthon Learning summary
+# Python Learning summary
 
 ## OPEN FILES
 there is a build it function called open, it will read the file using a  relative path to the terminal current directory, we can specify if we just want to read, append or write
