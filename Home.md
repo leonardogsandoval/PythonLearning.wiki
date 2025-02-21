@@ -1,5 +1,24 @@
 # PYthon Learning summary
 
+## OPEN FILES
+there is a build it function called open, it will read the file using a  relative path to the terminal current directory, we can specify if we just want to read, append or write
+
+`file = open ('file.txt', 'r')`  
+
+now we can read from it using the read method
+
+`content = file.read()`
+`print(content)`
+we can read a specific number of characters with read(5), for example it will read 5 characters
+
+additionally, we can read the lines of the file with readlines method, this will provide a variable of the type list, with all the lines as elements of the list
+
+`lines = file.readlines()`
+`for line in lines:
+  print(line)`
+
+and we need to close the file to avoid useless consumption of resources
+`file.close()`
 
 ## SMTP LIB 
 
