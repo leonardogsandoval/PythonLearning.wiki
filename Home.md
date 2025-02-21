@@ -114,17 +114,31 @@ we can provide a date to the datetime module
 some Apis will require parameters
 
 `def is_night():` 
+
     `parameter = {`
+
         `"lat": MY_LAT,`
+
         `"lng": MY_LONG,`
+
         `"formatted": 0`
+
     `}`
+
     `sunset_api_url ="https://api.sunrisesunset.io/json"`
+
     `sunset_response = requests.get(sunset_api_url, params=parameter)`
+
     `sunset_response.raise_for_status()`
+
     `sunset_data = sunset_response.json()`
+
     `sunrise = int(sunset_data["results"]["sunrise"].split("T")[1].split(":")[0])`
+
     `sunset = int(sunset_data["results"]["sunset"].split("T")[1].split(":")[0])`
+
     `time_now = datetime.now().hour`
+
 `     if time_now >= sunset or time_now <= sunrise:`
+
         `return True`
