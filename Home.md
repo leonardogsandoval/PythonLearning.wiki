@@ -41,6 +41,15 @@ and we need to close the file to avoid useless consumption of resources
 `file = open ('file.txt', 'a+')`  
 
 
+## OPEN FILES with WITH
+
+`with open("quotes.tx") as file:
+  all_quotes = file.readlines()
+  quote = random.choice(all_quotes)
+print(quote)
+`
+
+
 ## PATHLIB MODULE
 this module can be used to find the absolute path where a Python file is running, in case you want to know where the script is running
 
