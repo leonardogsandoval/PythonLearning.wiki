@@ -32,6 +32,7 @@ and we need to close the file to avoid useless consumption of resources
 ### Open a file to write on it and read if needed
 `file = open ('file.txt', 'w+')`  
 `file.write(text + "\n")`
+
 `file.seek(0,0)`  # this will restart the cursos to the start of the file
 `file.close()`
 ## SMTP LIB 
