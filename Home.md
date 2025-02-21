@@ -40,6 +40,14 @@ and we need to close the file to avoid useless consumption of resources
 ### Open a file to append on it and read if needed
 `file = open ('file.txt', 'a+')`  
 
+
+## PATHLIB MODULE
+this module can be used to find the absolute path where a Python file is running, in case you want to know where the script is running
+
+`from pathlib import Path`   import the Path class
+
+script_dir = Path(__file__)  get the full absolute path of the script running
+
 ## SMTP LIB 
 
 This library is used to connect to a mail server and send emails from it.
