@@ -16,7 +16,7 @@ additionally, we can read the lines of the file with readlines method, this will
 `lines = file.readlines()`
 
 `for line in lines:`
- ` print(line)``
+ `   print(line)`
 
 and we need to close the file to avoid useless consumption of resources
 `file.close()`
