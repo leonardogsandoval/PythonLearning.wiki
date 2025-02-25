@@ -142,3 +142,14 @@ some Apis will require parameters
 `     if time_now >= sunset or time_now <= sunrise:`
 
         `return True`
+
+
+
+## TYPE HINT IN FUNCTIONs
+
+When we create a Function we can pass arguments to the function, and we can also specify the type of those arguments and the type of the output when we return the output
+
+`def function(age: int)  --> bool:`
+   `if age >= 18:
+      can_drive = True
+    return can_drive`
