@@ -156,3 +156,22 @@ When we create a Function we can pass arguments to the function, and we can also
       `can_drive = True`
 
     `return can_drive`
+
+
+
+## LIST COMPRENHENSION
+
+List comprehension is a way to convert a list into another iterating on each elements of the original list. 
+Basic Listcomprenhension
+`new_list = [ i + 1 for i in original_list]`
+
+this will create a new list from the original_list, and each element of the new is the result of adding 1 to each element of the original list.
+
+LC accepts conditionals, deciding when to apply the process
+
+`new_list = [ i + 1 for i in original_list if i > 10]`
+
+and also accept else conditionals, but else needs to be added before the for.
+
+`new_list = [ i + 1 if i > 10 else i for i in original_list]`
+ 
