@@ -175,3 +175,22 @@ and also accept else conditionals, but else needs to be added before the for.
 
 `new_list = [ i + 1 if i > 10 else i for i in original_list]`
  
+
+
+## string and list methods
+
+to join of the elements of a list into a string
+
+`snake_cased_char_list = ['a', 'b']`
+
+`string = ''.join(snake_cased_char_list)`
+
+
+
+to remove unwanted characters from the beginning or the end of a string
+
+
+`string = "_a_b"`
+`string.strip('_')`
+
+
