@@ -1,5 +1,17 @@
 # Python Learning summary
 
+## Loop format
+
+`for i in range(var):`
+
+this will create loop that will iterate as many times as the value of the var inside the range method
+
+if we are noig to use the cariable i, we can use a _
+
+`for _ in range(length):`
+
+
+
 ## OPEN FILES
 there is a build it function called open, it will read the file using a  relative path to the terminal current directory, we can specify if we just want to read, append or write
 
@@ -192,5 +204,31 @@ to remove unwanted characters from the beginning or the end of a string
 
 `string = "_a_b"`
 `string.strip('_')`
+
+## String Module
+Python String module contains some constants, utility function, and classes for string manipulation
+
+`import string`
+
+`letters = string.ascii_letters`
+
+
+print(string.ascii_letters)
+print(string.ascii_lowercase)
+print(string.ascii_uppercase)
+print(string.digits)
+print(string.hexdigits)
+print(string.whitespace)  # ' \t\n\r\x0b\x0c'
+print(string.punctuation)
+
+## Random module
+
+The choice() function from the random module takes a sequence and returns a random item of the sequence
+random.choice(all_characters)  will give a random letter from all_characters string
+random.random()  will give a number between 0 and 1
+
+The algorithm on which random relies makes the generated pseudo-random numbers predictable. Therefore, although the random module is suitable for the most common applications, it cannot be used for cryptographic purposes, due to its deterministic nature.
+
+Instead of importing random, import the secrets module. Then change the print() call to use secrets.choice(all_characters)
 
 
