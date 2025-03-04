@@ -232,3 +232,33 @@ The algorithm on which random relies makes the generated pseudo-random numbers p
 Instead of importing random, import the secrets module. Then change the print() call to use secrets.choice(all_characters)
 
 
+## RE Module
+The re module allows you to use regular expressions in your code
+
+The compile() function from the re module compiles the string passed as the argument into a regular expression object that can be used by other re methods.
+
+The search() function from the re module analyzes the string passed as the argument looking for the first place where the regex pattern matches the string.
+
+`pattern = re.compile('i')`
+
+`quote = 'Not all those who wander are lost.'`
+
+`print(pattern.search(quote))`
+
+
+ the + quantifier means it should repeat **one or more** times.
+
+`pattern = re.compile('l+')`
+
+`quote = 'Not all those who wander are lost.'`
+
+`print(pattern.search(quote))
+
+
+the same result can be obtained without using the compile, for this we create the patter to search and the use the search function from the re module
+
+`pattern = 'l+'`
+
+`quote = 'Not all those who wander are lost.'`
+
+`print(re.search(pattern, quote))`
