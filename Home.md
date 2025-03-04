@@ -262,3 +262,5 @@ the same result can be obtained without using the compile, for this we create th
 `quote = 'Not all those who wander are lost.'`
 
 `print(re.search(pattern, quote))`
+
+the findall() function from the re module. It's similar to search but it returns a list with all the occurrences of the matched pattern.
