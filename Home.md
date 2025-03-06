@@ -321,3 +321,68 @@ we can save memory using generator expression. Generator expressions follow the 
 
 
 if __name__ == '__main__':  This will guarantee that the code is only executed as a script itself not as a imported module
+
+
+## Directories
+
+Dictionaries store data in the form of key-value pairs. A key is separated from the correspondent value by a colon. And each key-value pair is separated from the following pair by a comma:
+
+my_dict = {
+    'name': 'Michael',
+    'occupation': 'Lumberjack'
+}
+
+Keys must be unique within a dictionary and they can be only immutable data types. This means you cannot use a list or another dictionary as keys.
+
+You can access the data stored in a dictionary through its keys:
+
+my_dict = {
+    'name': 'Michael',
+    'occupation': 'Lumberjack'
+}
+
+my_dict['name'] # 'Michael'
+To add a new key-value pair after declaring a dictionary, you can indicate the key in the same way you would access an existing key, and set the value of the new key by using the assignment operator:
+
+my_dict = {
+    'name': 'Michael',
+    'occupation': 'Lumberjack'
+}
+
+my_dict['country'] = 'Canada'
+
+The same syntax can be used to change the value of an existing key.
+
+copper = {
+    'species': 'guinea pig',
+    'age': 2
+}
+copper['food'] = 'hay'
+copper['species'] = 'Cavia porcellus'
+
+To iterate over the keys of a dictionary, you can simply put the dictionary into a for loop
+for i in copper:
+    print(i)
+
+If you want to iterate over the values of the dictionary keys, one way is to use the .values() method.
+for i in copper.values():
+    print(i)
+
+Finally, if you want to be able to go through the key-value pairs, you can use the .items() method
+for i in copper.items():
+    print(i)
+
+.items() creates a data structures that stores each key-value pair in a distinct tuple. To iterate over the elements in those tuples you can add a second loop variable
+for i, j in dict.items():
+    print(i, j)
+
+You can remove a key-value pair from a dictionary by using the del keyword:
+del my_dict['occupation']
+
+
+
+
+
+
+
+
