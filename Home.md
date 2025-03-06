@@ -255,7 +255,7 @@ The search() function from the re module analyzes the string passed as the argum
 `print(pattern.search(quote))
 
 
-the same result can be obtained without using the compile, for this we create the patter to search and the use the search function from the re module
+the same result can be obtained without using the compile, for this we create the pattern to search and then use the search function from the re module
 
 `pattern = 'l+'`
 
@@ -264,3 +264,60 @@ the same result can be obtained without using the compile, for this we create th
 `print(re.search(pattern, quote))`
 
 the findall() function from the re module. It's similar to search but it returns a list with all the occurrences of the matched pattern.
+
+len(re.findall(pattern, password)) this will give you the amount of times it found the pattern in the password
+
+### Regular expressions
+
+Square brackets indicate a character class and match one character among those specified between the brackets. For example, ma[dnt] matches either mad, man, or mat
+
+Character classes also allow you to indicate a range of characters to match. You need to specify the starting and the ending characters separated by an hyphen, -. Characters follow the Unicode order.
+
+The caret, ^, placed at the beginning of the character class, matches all the characters except those specified in the class. pattern = '[^a-z]t'
+
+The dot character is a wildcard that matches any character in a string — except for a newline character by default
+
+If you need to match a character that has a special meaning in the pattern, such as . or +, you can escape it by prepending a backslash character, \. For example, this matches a literal plus sign: \+.
+
+Python provides a particular type of string called raw string. Raw strings are prefixed with a r. The key distinction from regular strings lies in how they handle the backslash character: in raw strings, backslashes are treated as literal characters rather than escape characters. When writing regular expressions, using raw strings is a good practice, since they can usually contain a lot of \ characters. r'[0-9]' this is the same as r'\d'
+The [^0-9] class is equivalent to \D
+Alphanumeric characters can be matched with \w and non-alphanumeric characters can be matched with \W. [^a-zA-Z0-9] class can be replaced with \W
+
+\w character class is equivalent to [a-zA-Z0-9_], it includes the underscore as it can be included in variable names
+
+we can interpolate with f a variable in the raw string , in this case the symbols variable is equal to string.punctuation fr'[{symbols}]'
+
+
+## All Function
+all() is a built-in Python function that returns True if all the elements inside a given iterable evaluate to True. Otherwise, it returns False.
+this code 
+while true:
+        generate a password
+
+        specify constraints, and regex pattern for that constraint
+
+        for constraint, pattern in constraints:
+            if constraint <= len(re.findall(pattern, password)):
+                count += 1
+            
+        if count == 4:
+            break
+Can be replaced using the all(), note that inside all() there is a list comprehension generating a temporary list of the boolean result of comparing
+
+        if all(
+            [
+                constraint <= len(re.findall(pattern, password))
+                for constraint, pattern in constraints
+            ]
+        ):
+            break
+
+we can save memory using generator expression. Generator expressions follow the syntax of list comprehensions but they use parentheses instead of square brackets.
+        if all(
+            constraint <= len(re.findall(pattern, password))
+            for constraint, pattern in constraints
+        ):
+            break
+
+
+if __name__ == '__main__':  This will guarantee that the code is only executed as a script itself not as a imported module
