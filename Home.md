@@ -229,6 +229,14 @@ my_list = ['larch', 'birch']
 tree_list = ['fir', 'redwood', 'pine']
 my_list.extend(tree_list)
 
+## range function
+
+To create a sequence of digits in a list
+
+my_list = list(range(0,10,1)
+print(my_list)
+
+
 ## Random module
 
 The choice() function from the random module takes a sequence and returns a random item of the sequence
