@@ -221,6 +221,14 @@ print(string.hexdigits)
 print(string.whitespace)  # ' \t\n\r\x0b\x0c'
 print(string.punctuation)
 
+## extend method
+
+with extend() we can add elemets from an iterable to the end of a list
+
+my_list = ['larch', 'birch']
+tree_list = ['fir', 'redwood', 'pine']
+my_list.extend(tree_list)
+
 ## Random module
 
 The choice() function from the random module takes a sequence and returns a random item of the sequence
@@ -323,7 +331,7 @@ we can save memory using generator expression. Generator expressions follow the 
 if __name__ == '__main__':  This will guarantee that the code is only executed as a script itself not as a imported module
 
 
-## Directories
+## Dictionaries
 
 Dictionaries store data in the form of key-value pairs. A key is separated from the correspondent value by a colon. And each key-value pair is separated from the following pair by a comma:
 
@@ -381,8 +389,35 @@ del my_dict['occupation']
 
 
 
+The list(dict) will create a list using the keys of the dict
 
+my_graph = {
+    'A': [('B', 3), ('D', 1)],
+    'B': [('A', 3), ('C', 4)],
+    'C': [('B', 4), ('D', 7)],
+    'D': [('A', 1), ('C', 7)]
+}
 
+unvisited = list(my_graph) 
+Result:
+Unvisited: ['A', 'B', 'C', 'D']
 
+With a dictionary comprehension, you can create a dictionary starting from an existing dictionary:
+`key: val for key in dict}`
+In the example above, val is the value that key will have in the new dictionary, and dict is the existing dictionary.
 
+Dictionary comprehensions support conditional if/else syntax too
+`{key: val_1 if condition else val_2 for key in dict}`
 
+## MIN function
+if you pass a list to min() this will will provide the smaller value of the list, or the first element in alphabetical order
+list = ["a"."b"]
+first_leter=min(list)
+
+but we can also pass a function as argument we can modify the min criteria
+weight = {"a": 10, "b": 5}
+list = ["a"."b"]
+first_leter=min(list,key=weight.get)
+
+## ternary conditional
+targets_to_print = [target] if target else graph
